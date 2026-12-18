@@ -1,0 +1,10 @@
+2026-12-18T11:25:18.755 [INFO] Using device: /dev/bus/usb/001/007
+2026-12-18T11:25:18.755 [INFO] USB device opened. Path: /dev/bus/usb/001/007, Interface: 1, EP IN: 0x81, EP OUT: 0x01, OUT wMaxPacketSize: 512
+2026-12-18T11:25:18.755 [INFO] Starting handshake
+2026-12-18T11:25:18.755 [INFO] Handshake successful.
+2026-12-18T11:25:18.755 [VERBOSE] Device type is empty; skipping filename compatibility checks.
+2026-12-18T11:25:18.860 [INFO] Received PIT entries: 55
+2026-12-18T11:25:18.861 [INFO] PIT received with 55 entries.
+2026-12-18T11:25:18.861 [INFO] Processing archive: /home/user/a022f/twrp_a022f_v3.tar
+2026-12-18T11:25:18.861 [VERBOSE] TAR entry: recovery.img (25165824 bytes) -> PIT: recovery (ID 36)
+2026-12-18T11:25:20.563 [INFO] Flashing completed successfully.
